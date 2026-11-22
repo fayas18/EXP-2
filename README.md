@@ -2,7 +2,7 @@
 
 | **Name:** |FAYAS GANI S| **Reg. No.:** |26013026 |
 |---|---|---|---|
-| **Date:** |12-11-2026 | **Batch / Section:** | 26ODJ084|
+| **Date:** |22-11-2026 | **Batch / Section:** | 26ODJ084|
 
 ---
 
